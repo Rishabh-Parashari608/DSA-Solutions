@@ -191,6 +191,7 @@ My DSA journey with optimized solutions to LeetCode and GeeksforGeeks problems, 
 | [2567-minimum-score-by-changing-two-elements](https://github.com/Rishabh-Parashari608/DSA-Solutions/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [2747-count-zero-request-servers](https://github.com/Rishabh-Parashari608/DSA-Solutions/tree/master/2747-count-zero-request-servers) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/Rishabh-Parashari608/DSA-Solutions/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Rishabh-Parashari608/DSA-Solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/Rishabh-Parashari608/DSA-Solutions/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/Rishabh-Parashari608/DSA-Solutions/tree/master/3727-maximum-alternating-sum-of-squares) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Rishabh-Parashari608/DSA-Solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
@@ -290,6 +291,7 @@ My DSA journey with optimized solutions to LeetCode and GeeksforGeeks problems, 
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/Rishabh-Parashari608/DSA-Solutions/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/Rishabh-Parashari608/DSA-Solutions/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/Rishabh-Parashari608/DSA-Solutions/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Rishabh-Parashari608/DSA-Solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3723-maximize-sum-of-squares-of-digits](https://github.com/Rishabh-Parashari608/DSA-Solutions/tree/master/3723-maximize-sum-of-squares-of-digits) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/Rishabh-Parashari608/DSA-Solutions/tree/master/3727-maximum-alternating-sum-of-squares) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Rishabh-Parashari608/DSA-Solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
@@ -353,6 +355,7 @@ My DSA journey with optimized solutions to LeetCode and GeeksforGeeks problems, 
 | [2916-subarrays-distinct-element-sum-of-squares-ii](https://github.com/Rishabh-Parashari608/DSA-Solutions/tree/master/2916-subarrays-distinct-element-sum-of-squares-ii) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/Rishabh-Parashari608/DSA-Solutions/tree/master/3331-find-subtree-sizes-after-changes) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/Rishabh-Parashari608/DSA-Solutions/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Rishabh-Parashari608/DSA-Solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/Rishabh-Parashari608/DSA-Solutions/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
 | [3934-smallest-unique-subarray](https://github.com/Rishabh-Parashari608/DSA-Solutions/tree/master/3934-smallest-unique-subarray) |
 ## Counting
@@ -366,6 +369,7 @@ My DSA journey with optimized solutions to LeetCode and GeeksforGeeks problems, 
 | [1160-find-words-that-can-be-formed-by-characters](https://github.com/Rishabh-Parashari608/DSA-Solutions/tree/master/1160-find-words-that-can-be-formed-by-characters) |
 | [1267-count-servers-that-communicate](https://github.com/Rishabh-Parashari608/DSA-Solutions/tree/master/1267-count-servers-that-communicate) |
 | [1356-sort-integers-by-the-number-of-1-bits](https://github.com/Rishabh-Parashari608/DSA-Solutions/tree/master/1356-sort-integers-by-the-number-of-1-bits) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Rishabh-Parashari608/DSA-Solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Number Theory
 |  |
 | ------- |
@@ -522,6 +526,7 @@ My DSA journey with optimized solutions to LeetCode and GeeksforGeeks problems, 
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/Rishabh-Parashari608/DSA-Solutions/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/Rishabh-Parashari608/DSA-Solutions/tree/master/3331-find-subtree-sizes-after-changes) |
 | [3498-reverse-degree-of-a-string](https://github.com/Rishabh-Parashari608/DSA-Solutions/tree/master/3498-reverse-degree-of-a-string) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Rishabh-Parashari608/DSA-Solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Rishabh-Parashari608/DSA-Solutions/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3579-minimum-steps-to-convert-string-with-operations](https://github.com/Rishabh-Parashari608/DSA-Solutions/tree/master/3579-minimum-steps-to-convert-string-with-operations) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/Rishabh-Parashari608/DSA-Solutions/tree/master/3841-palindromic-path-queries-in-a-tree) |
