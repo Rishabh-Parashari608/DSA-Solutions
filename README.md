@@ -767,6 +767,7 @@ My DSA journey with optimized solutions to LeetCode and GeeksforGeeks problems, 
 | [0997-find-the-town-judge](https://github.com/Rishabh-Parashari608/DSA-Solutions/tree/master/0997-find-the-town-judge) |
 | [1192-critical-connections-in-a-network](https://github.com/Rishabh-Parashari608/DSA-Solutions/tree/master/1192-critical-connections-in-a-network) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Rishabh-Parashari608/DSA-Solutions/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+| [1791-find-center-of-star-graph](https://github.com/Rishabh-Parashari608/DSA-Solutions/tree/master/1791-find-center-of-star-graph) |
 | [2076-process-restricted-friend-requests](https://github.com/Rishabh-Parashari608/DSA-Solutions/tree/master/2076-process-restricted-friend-requests) |
 | [2097-valid-arrangement-of-pairs](https://github.com/Rishabh-Parashari608/DSA-Solutions/tree/master/2097-valid-arrangement-of-pairs) |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Rishabh-Parashari608/DSA-Solutions/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
